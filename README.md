@@ -1,1 +1,2 @@
-Hi! Hello World!
+Hi !
+Selamat Datang di Repo Sederhana ini :)
